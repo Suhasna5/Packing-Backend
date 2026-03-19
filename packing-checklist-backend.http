@@ -1,0 +1,6 @@
+@packing_checklist_backend_HostAddress = http://localhost:0
+
+GET {{packing_checklist_backend_HostAddress}}/api/packing
+Accept: application/json
+
+###

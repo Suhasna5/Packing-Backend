@@ -1,0 +1,56 @@
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/appsettings.Development.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/appsettings.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/packing-checklist-backend.staticwebassets.endpoints.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/packing-checklist-backend
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/packing-checklist-backend.deps.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/packing-checklist-backend.runtimeconfig.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/packing-checklist-backend.dll
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/bin/Debug/net10.0/packing-checklist-backend.pdb
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.GeneratedMSBuildEditorConfig.editorconfig
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.AssemblyInfoInputs.cache
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.AssemblyInfo.cs
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.csproj.CoreCompileInputs.cache
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.MvcApplicationPartsAssemblyInfo.cache
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/scopedcss/bundle/packing-checklist-backend.styles.css
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/staticwebassets.build.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/staticwebassets.development.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/swae.build.ex.cache
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.dll
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/refint/packing-checklist-backend.dll
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.pdb
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/packing-checklist-backend.genruntimeconfig.cache
+/Users/realdulain/Documents/SLIIT/Y3S1/CSP - SE3022 - Case Study Project/Labs/Lab 5/packing-checklist-app/packing-checklist-backend/obj/Debug/net10.0/ref/packing-checklist-backend.dll
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\appsettings.Development.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\appsettings.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\packing-checklist-backend.staticwebassets.endpoints.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\packing-checklist-backend.exe
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\packing-checklist-backend.deps.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\packing-checklist-backend.runtimeconfig.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\packing-checklist-backend.dll
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\bin\Debug\net10.0\packing-checklist-backend.pdb
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\rpswa.dswa.cache.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.GeneratedMSBuildEditorConfig.editorconfig
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.AssemblyInfoInputs.cache
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.AssemblyInfo.cs
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.csproj.CoreCompileInputs.cache
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.MvcApplicationPartsAssemblyInfo.cache
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\rjimswa.dswa.cache.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\scopedcss\bundle\packing-checklist-backend.styles.css
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\staticwebassets.build.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\staticwebassets.build.json.cache
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\staticwebassets.development.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\swae.build.ex.cache
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.dll
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\refint\packing-checklist-backend.dll
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.pdb
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\packing-checklist-backend.genruntimeconfig.cache
+S:\Y3\S1\CSP\Lab5\packing-checklist-app\packing-checklist-backend\obj\Debug\net10.0\ref\packing-checklist-backend.dll
